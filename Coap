@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>COAP Infotech</title>
+  <style>
+    body {
+      margin:0; padding:0;
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2; /* cinza claro */
+      color: #333;
+    }
+    header {
+      background-color: #2f4f2f; /* verde escuro */
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 { margin: 0; font-size: 2.5em; }
+    main { padding: 20px; }
+    .cta {
+      margin-top: 30px;
+      text-align: center;
+    }
+    .cta a {
+      background-color: #2f4f2f;
+      color: white;
+      padding: 15px 30px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-size: 1.2em;
+    }
+    .products {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      margin-top: 40px;
+    }
+    .product-card {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      width: 300px;
+      margin: 10px;
+      padding: 20px;
+    }
+    .product-card h3 {
+      color: #2f4f2f;
+      margin-top: 0;
+    }
+    .product-card p {
+      font-size: 0.95em;
+      line-height: 1.4;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>COAP Infotech</h1>
+    <p>Soluções em pontas cerâmicas para pulverização agrícola</p>
+  </header>
+
+  <main>
+    <div class="cta">
+      <a href="https://wa.me/553598428761" target="_blank">
+        Fale conosco via WhatsApp
+      </a>
+    </div>
+
+    <section class="products">
+      <div class="product-card">
+        <h3>Ponta COAP (jato cônico vazio – 90°)</h3>
+        <p>Tecnologia para pulverizações agrícolas em culturas de alta densidade foliar, ideal para aplicações de inseticidas e fungicidas de contato. Distribuição uniforme de gotas muito finas a finas, compatível com pulverizadores de barras, turbopulverizadores, costais e drones.citeturn0search2</p>
+      </div>
+
+      <div class="product-card">
+        <h3>Ponta COAP FRUTI (jato cônico vazio)</h3>
+        <p>Desenvolvida para fruticultura e horticultura: excelente penetração e cobertura em culturas como uva, citrus, manga, café e hortaliças. Disponível nos ângulos 40°, 60° e 90°. Fabricada em cerâmica de alta durabilidade.:contentReference[oaicite:1]{index=1}</p>
+      </div>
+
+      <div class="product-card">
+        <h3>Ponta COAP FULL (jato cônico cheio – 80°)</h3>
+        <p>Proporciona cobertura uniforme nos terços superior, médio e inferior da cultura. Ideal para pulverizadores de barras, turbinas, costais e drones. Alta resistência ao desgaste e corrosão.:contentReference[oaicite:2]{index=2}</p>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
